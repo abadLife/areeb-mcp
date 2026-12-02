@@ -1,0 +1,44 @@
+{
+  "name": "areeb",
+  "version": "0.1.0",
+  "description": "Build screens with your writers' Arabic and English copy from Areeb, and keep the app's language files up to date.",
+  "author": {
+    "name": "Areeb",
+    "url": "https://areb.app"
+  },
+  "homepage": "https://areb.app/developers",
+  "license": "UNLICENSED",
+  "keywords": [
+    "areeb",
+    "copy",
+    "i18n",
+    "arabic",
+    "figma"
+  ],
+  "skills": "./skills/",
+  "mcpServers": "./.mcp.json",
+  "interface": {
+    "displayName": "Areeb",
+    "shortDescription": "Your writers' copy, in your code",
+    "longDescription": "Build screens from Figma with the keys and Arabic and English copy your writers wrote in Areeb, and bring their latest wording into the app's language files with one ask.",
+    "developerName": "Areeb",
+    "category": "Developer Tools",
+    "capabilities": [
+      "Interactive",
+      "Write"
+    ],
+    "websiteURL": "https://areb.app",
+    "privacyPolicyURL": "https://areb.app/privacy",
+    "termsOfServiceURL": "https://areb.app/terms",
+    "defaultPrompt": [
+      "Build this screen with the Areeb keys: <Figma link>",
+      "Bring the latest Areeb phrases into the code"
+    ],
+    "logo": "./assets/areeb-logo.png",
+    "logoDark": "./assets/areeb-logo-dark.png",
+    "composerIcon": "./assets/areeb-logo.png",
+    "composerIconDark": "./assets/areeb-logo-dark.png",
+    "brandColor": "#7C3AED"
+  },
+  "repository": "https://github.com/abadLife/areeb-mcp"
+}

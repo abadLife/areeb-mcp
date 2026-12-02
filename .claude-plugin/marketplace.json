@@ -1,0 +1,14 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "areeb",
+  "description": "Areeb for coding agents.",
+  "owner": { "name": "Areeb", "url": "https://areb.app" },
+  "plugins": [
+    {
+      "name": "areeb",
+      "description": "Areeb's MCP server and skills: build screens from Figma with your writers' keys, and bring their latest copy into your language files.",
+      "source": "./",
+      "category": "productivity"
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "name": "areeb",
+  "version": "0.1.0",
+  "description": "Build screens from Figma with your writers' Areeb keys, and bring their latest Arabic and English copy into your language files.",
+  "mcpServers": {
+    "areeb": {
+      "httpUrl": "https://areb.app/mcp",
+      "oauth": { "enabled": true }
+    }
+  }
+}

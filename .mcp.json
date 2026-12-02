@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "areeb": {
+      "type": "http",
+      "url": "https://areb.app/mcp"
+    }
+  }
+}
