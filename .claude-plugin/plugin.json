@@ -19,5 +19,6 @@
   ],
   "mcpServers": "./.mcp.json",
   "privacyPolicyUrl": "https://areb.app/privacy",
-  "icon": "./assets/icon.png"
+  "icon": "./assets/icon.png",
+  "license": "MIT"
 }
