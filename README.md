@@ -22,7 +22,16 @@ Then run `/mcp`, pick **areeb**, choose **Authenticate**, and press **Allow**.
 
 ### Codex
 
-Plugins → **Add** → **Add a marketplace** → paste `https://github.com/abadLife/areeb-mcp` → install **Areeb** → press **Allow**.
+Plugins → **Add** → **Add a marketplace** → paste `https://github.com/abadLife/areeb-mcp` → install **Areeb**.
+
+Then sign in, in **Terminal** (not in a Codex chat):
+
+```
+codex mcp login areeb
+```
+
+Press **Allow** in the browser, then start a new Codex chat. With the ChatGPT app and no `codex`
+command, use `/Applications/ChatGPT.app/Contents/Resources/codex-cli/bin/codex mcp login areeb`.
 
 ### Cursor
 
