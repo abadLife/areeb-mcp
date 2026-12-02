@@ -10,11 +10,13 @@ The text on the screen belongs to the writers in Areeb. Never copy the words fro
 
 ## Steps
 
-1. Get the frame's text and keys from Areeb: call `get_figma_phrases` with the Figma link. It
-   gives each text layer's key, its text in every language, and the exact call to write.
-2. Each text layer on a screen marked Ready for dev also has an Areeb note reading
-   `Areeb key: <key>` (in Figma's design context, `data-areeb-annotations`). Use the key after
-   `Areeb key: ` as written, without backslashes.
+1. Read the frame with Figma's own tools first. The layout comes from Figma; don't rebuild it by
+   guesswork.
+2. Each text layer on a screen marked Ready for dev has an Areeb note reading `Areeb key: <key>`
+   (in Figma's design context, `data-areeb-annotations`). That note is the key: use what follows
+   `Areeb key: ` as written, without backslashes. Only for layers without a note, or when Figma
+   isn't connected, call `get_figma_phrases` with the Figma link: it gives each text layer's key,
+   its text in every language, and the exact call to write.
 3. Write the call for the key (for example `t("<key>")`), never the layer's text.
 4. A key not in the app's language files yet: write the call anyway, then bring the latest
    phrases in (`areeb-pull`). If it's still missing, tell the developer the writer has to Sync it
