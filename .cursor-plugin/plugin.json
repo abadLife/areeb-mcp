@@ -3,11 +3,21 @@
   "displayName": "Areeb",
   "version": "0.1.0",
   "description": "Areeb's MCP server and skills: build screens from Figma with your writers' keys, and bring their latest copy into your language files.",
-  "author": { "name": "Areeb", "url": "https://areb.app" },
+  "author": {
+    "name": "Areeb",
+    "url": "https://areb.app"
+  },
   "logo": "./assets/areeb-logo.svg",
   "homepage": "https://areb.app/developers",
   "repository": "https://github.com/abadLife/areeb-mcp",
-  "keywords": ["areeb", "copy", "i18n", "arabic", "figma", "mcp"],
+  "keywords": [
+    "areeb",
+    "copy",
+    "i18n",
+    "arabic",
+    "figma",
+    "mcp"
+  ],
   "skills": "./skills/",
   "mcpServers": "./.mcp.json"
 }
