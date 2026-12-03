@@ -2,7 +2,7 @@
   "name": "areeb",
   "displayName": "Areeb",
   "version": "1.0.0",
-  "description": "Areeb's MCP server and skills: build screens from Figma with your writers' keys, and bring their latest copy into your language files.",
+  "description": "Build screens from Figma with your writers' keys, and bring their latest Arabic and English copy into your app's language files.",
   "author": {
     "name": "Areeb",
     "url": "https://areb.app"
@@ -19,6 +19,9 @@
   ],
   "mcpServers": "./.mcp.json",
   "privacyPolicyUrl": "https://areb.app/privacy",
+  "termsOfServiceUrl": "https://areb.app/terms",
+  "supportUrl": "https://areb.app/support",
+  "documentationUrl": "https://areb.app/developers",
   "icon": "./.claude-plugin/icon.png",
   "license": "MIT"
 }
