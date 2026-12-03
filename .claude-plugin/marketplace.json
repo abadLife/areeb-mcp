@@ -2,7 +2,10 @@
   "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
   "name": "areeb",
   "description": "Areeb for coding agents.",
-  "owner": { "name": "Areeb", "url": "https://areb.app" },
+  "owner": {
+    "name": "Areeb",
+    "url": "https://areb.app"
+  },
   "plugins": [
     {
       "name": "areeb",

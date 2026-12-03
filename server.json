@@ -3,7 +3,15 @@
   "name": "app.areb/mcp",
   "title": "Areeb",
   "description": "Your writers' Arabic and English copy from Areeb, in your code: keys for Figma screens and the latest language files.",
-  "repository": { "url": "https://github.com/abadLife/areeb-mcp", "source": "github" },
-  "version": "0.1.0",
-  "remotes": [{ "type": "streamable-http", "url": "https://areb.app/mcp" }]
+  "repository": {
+    "url": "https://github.com/abadLife/areeb-mcp",
+    "source": "github"
+  },
+  "version": "1.0.0",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://areb.app/mcp"
+    }
+  ]
 }
